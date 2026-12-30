@@ -16,10 +16,12 @@ I am a PhD student at Inatel, in Brazil. I study how machine learning and optimi
 OFDM signals have high power peaks, and these peaks reduce the efficiency of the power amplifier. My research finds the best values for a few reserved subcarriers, so the peaks drop and the transmitted data stays the same.
 
 <p align="center">
-<img src="assets/method-nn.svg" width="264" alt="Neural networks: learn the best tones from data">
-<img src="assets/method-rl.svg" width="264" alt="Reinforcement learning: improve each choice by reward">
-<img src="assets/method-projections.svg" width="264" alt="Projections: meet every constraint step by step">
+<a href="https://github.com/BiaSabrina/papr-reduction-explained/blob/main/neural-networks.md"><img src="assets/method-nn.svg" width="264" alt="Neural networks: learn the best tones from data"></a>
+<a href="https://github.com/BiaSabrina/papr-reduction-explained/blob/main/reinforcement-learning.md"><img src="assets/method-rl.svg" width="264" alt="Reinforcement learning: improve each choice by reward"></a>
+<a href="https://github.com/BiaSabrina/papr-reduction-explained/blob/main/projections.md"><img src="assets/method-projections.svg" width="264" alt="Projections: meet every constraint step by step"></a>
 </p>
+
+Select a card to learn how each method works.
 
 <sub>Top figure: one simulated OFDM symbol with 64 subcarriers, 10 of them reserved, QPSK, solved with iterative projections.</sub>
 
