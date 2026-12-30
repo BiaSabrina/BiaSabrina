@@ -32,7 +32,7 @@ I teach neural networks, reinforcement learning and a bit of geometry to shape t
 | Repository | What is inside |
 |---|---|
 | [**PAPR_Reduction_Code**](https://github.com/BiaSabrina/PAPR_Reduction_Code) | Python script that compares a neural network with PTS, MCSA and DFT spreading |
-| [**PAPR_Reduction_NN_dataset**](https://github.com/BiaSabrina/PAPR_Reduction_NN_dataset) | One million OFDM symbols to train and test the neural network |
+| [**PAPR_Reduction_NN_dataset**](https://github.com/BiaSabrina/PAPR_Reduction_NN_dataset) | One million OFDM symbols to train and test the neural network, also published in [Redape (Embrapa)](https://doi.org/10.48432/EIEHMR) |
 
 ## Papers
 
